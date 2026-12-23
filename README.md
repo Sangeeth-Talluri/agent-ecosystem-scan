@@ -10,7 +10,7 @@ needs a hard attention signal, and every verdict says what the hype omits.
 
 ## Read the latest
 
-- Latest digest: [`scans/scan-2026-12-22.md`](scans/scan-2026-12-22.md)
+- Latest digest: [`scans/scan-2026-12-23.md`](scans/scan-2026-12-23.md)
 - All digests: [`scans/`](scans/) — one file per day, since 2026-11-20
 - Adoption backlog: [`ADOPTION-BACKLOG.md`](ADOPTION-BACKLOG.md) — every
   adoption point ever distilled, as a checklist, with shipped items marked
